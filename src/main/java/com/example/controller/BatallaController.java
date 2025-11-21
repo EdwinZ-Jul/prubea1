@@ -8,7 +8,8 @@ import org.springframework.web.bind.annotation.*;
 @RequestMapping("/api/batallas")
 public class BatallaController {
 
-    private final BatallaService batallaService;
+    private final BatallaService batallaService;// prueba
+
 
     public BatallaController(BatallaService batallaService) {
         this.batallaService = batallaService;
